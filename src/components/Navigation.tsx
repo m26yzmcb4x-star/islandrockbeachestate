@@ -22,7 +22,9 @@ export default function Navigation() {
     }, []);
 
 
-    // Combined nav links for consistency
+    // Combined nav links for consistency.
+    // Grouped into six top-level items (three with dropdowns) instead of a
+    // flat list of ten, so the header reads clean rather than cluttered.
     // Ordered by owner priority: golf and investment lead, villas follow, hotel last.
     const navLinks: { name: string; href: string; children?: { name: string; href: string }[] }[] = [
         {
@@ -32,17 +34,27 @@ export default function Navigation() {
                 { name: "Clubhouse", href: "/golf/clubhouse" },
             ]
         },
-        { name: "Masterplan", href: "/masterplan" },
         { name: "Investment", href: "/investment" },
-        { name: "The Villas", href: "/villas" },
+        { name: "Villas", href: "/villas" },
         { name: "Hotel", href: "/hotel" },
-        { name: "The Estate", href: "/" },
-        { name: "Location", href: "/location" },
-        { name: "Lifestyle", href: "/lifestyle" },
-        { name: "Gallery", href: "/gallery" },
-        { name: "Insights", href: "/blog" },
-        { name: "FAQ", href: "/faq" },
+        {
+            name: "Estate", href: "/", children: [
+                { name: "Masterplan", href: "/masterplan" },
+                { name: "Location", href: "/location" },
+            ]
+        },
+        {
+            name: "Discover", href: "/gallery", children: [
+                { name: "Gallery", href: "/gallery" },
+                { name: "Lifestyle", href: "/lifestyle" },
+                { name: "Insights", href: "/blog" },
+                { name: "FAQ", href: "/faq" },
+            ]
+        },
     ];
+
+    const isLinkActive = (link: { href: string; children?: { href: string }[] }) =>
+        pathname === link.href || !!link.children?.some((c) => pathname === c.href);
 
     return (
         <>
@@ -65,7 +77,7 @@ export default function Navigation() {
                             <div key={link.href} className={styles.navItem}>
                                 <Link
                                     href={link.href}
-                                    className={`${styles.link} ${pathname === link.href ? styles.active : ''}`}
+                                    className={`${styles.link} ${isLinkActive(link) ? styles.active : ''}`}
                                 >
                                     {link.name}
                                     {link.children && <span className={styles.caret}>▾</span>}
