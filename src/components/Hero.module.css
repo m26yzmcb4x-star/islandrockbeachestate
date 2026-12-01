@@ -39,7 +39,7 @@
     /* Taller to allow for scrolling parallax */
     top: -10%;
     /* Center it vertically initially */
-    background-image: url('/images/new-island-rock-detail.jpg');
+    background-image: url('/images/estate-aerial-wide.jpg');
     background-size: cover;
     background-position: center;
     image-rendering: -webkit-optimize-contrast;

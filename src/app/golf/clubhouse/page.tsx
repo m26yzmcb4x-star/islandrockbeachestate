@@ -46,14 +46,14 @@ export default function GolfClubhousePage() {
                     </div>
                     <div className={styles.imageColumn} style={{ position: 'relative', minHeight: '360px' }}>
                         <Image
-                            src="/images/clubhouse-exterior-real.jpg"
-                            alt="A golf clubhouse overlooking a green, representative of the setting planned for Island Rock"
+                            src="/images/clubhouse-lounge.jpg"
+                            alt="The clubhouse lounge, pro shop and bar, in the estate's high-thatch style"
                             fill
                             style={{ objectFit: 'cover', borderRadius: '4px' }}
                             sizes="(max-width: 768px) 100vw, 50vw"
                         />
                         <div style={{ position: 'absolute', bottom: '8px', left: '8px', background: 'rgba(0,0,0,0.55)', color: 'white', fontSize: '0.65rem', letterSpacing: '0.1em', textTransform: 'uppercase', padding: '0.25rem 0.5rem', borderRadius: '2px' }}>
-                            Representative Image
+                            Concept Image
                         </div>
                     </div>
                 </div>

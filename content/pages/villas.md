@@ -1,11 +1,11 @@
 ---
 headline: "The Villas"
-subheadline: "Architecture driven by natural materials and light."
+subheadline: "High thatch architecture driven by natural materials and light."
 cta_text: "Investment Info"
 cta_link: "/investment"
 intro_title: "Design Ethos"
-intro_text: "Our villas draw inspiration from traditional Mozambican craftsmanship, fused with modern minimalist design — large sliding doors that dissolve the barrier between indoor and outdoor living. Final architecture and material choices will be confirmed as the design is finalised."
-intro_image: "/images/villa-exterior-real.jpg"
+intro_text: "Our villas draw inspiration from traditional Mozambican craftsmanship, fused with modern minimalist design — high thatch roofs, natural materials, and large sliding doors that dissolve the barrier between indoor and outdoor living."
+intro_image: "/images/villa-golden-hour.jpg"
 features_title: "Villa Features"
 features:
   - title: "Space"

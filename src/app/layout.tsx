@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     description: `${FACTS.positioningLine} ${FACTS.golf.holes} holes, ${FACTS.villas.planned} private villas and a sea-facing hotel — all at concept stage in ${FACTS.location}.`,
     images: [
       {
-        url: "/images/villa-coastline-aerial.jpg",
+        url: "/images/estate-aerial-wide.jpg",
         width: 1200,
         height: 630,
         alt: "Aerial view of Island Rock Golf Estate",
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Island Rock Golf Estate | Accessible Luxury in Mozambique",
     description: "A private golf and beachfront estate in Jangamo, Mozambique.",
-    images: ["/images/villa-coastline-aerial.jpg"],
+    images: ["/images/estate-aerial-wide.jpg"],
   },
 };
 
@@ -77,7 +77,7 @@ export default function RootLayout({
               "name": "Island Rock Golf Estate",
               "url": "https://islandrockestate.com",
               "logo": "https://islandrockestate.com/images/island-rock-logo.png",
-              "image": "https://islandrockestate.com/images/villa-coastline-aerial.jpg",
+              "image": "https://islandrockestate.com/images/estate-aerial-wide.jpg",
               "description": `${FACTS.positioningLine} ${FACTS.golf.holes} holes, ${FACTS.villas.planned} private villas and a sea-facing hotel — all at concept stage in ${FACTS.location}.`,
               "address": {
                 "@type": "PostalAddress",

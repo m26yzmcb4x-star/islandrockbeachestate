@@ -40,12 +40,15 @@ export default function Home() {
             </div>
             <div className={styles.imageColumn} style={{ position: 'relative', minHeight: '500px' }}>
               <Image
-                src="/images/beach-coastline-sunset.jpg"
-                alt="Panoramic sunset over the Island Rock coastline"
+                src="/images/estate-walking-path.jpg"
+                alt="A path through the estate toward the golf course and ocean"
                 fill
                 style={{ objectFit: 'cover', borderRadius: '4px' }}
                 sizes="(max-width: 768px) 100vw, 50vw"
               />
+              <div style={{ position: 'absolute', bottom: '8px', left: '8px', background: 'rgba(0,0,0,0.55)', color: 'white', fontSize: '0.65rem', letterSpacing: '0.1em', textTransform: 'uppercase', padding: '0.25rem 0.5rem', borderRadius: '2px' }}>
+                Concept Image
+              </div>
             </div>
           </div>
         </ScrollReveal>
@@ -56,12 +59,15 @@ export default function Home() {
           <div className={styles.introGrid}>
             <div className={styles.imageColumn} style={{ position: 'relative', minHeight: '500px' }}>
               <Image
-                src="/images/villa-coastline-aerial.jpg"
-                alt="Aerial view of the villa and pristine coastline"
+                src="/images/estate-aerial-close.jpg"
+                alt="Aerial view of the estate, golf course and coastline"
                 fill
                 style={{ objectFit: 'cover', borderRadius: '4px' }}
                 sizes="(max-width: 768px) 100vw, 50vw"
               />
+              <div style={{ position: 'absolute', bottom: '8px', left: '8px', background: 'rgba(0,0,0,0.55)', color: 'white', fontSize: '0.65rem', letterSpacing: '0.1em', textTransform: 'uppercase', padding: '0.25rem 0.5rem', borderRadius: '2px' }}>
+                Concept Image
+              </div>
             </div>
             <div className={styles.textColumn}>
               <span className={styles.sectionTitle}>The Investment</span>
@@ -139,14 +145,14 @@ export default function Home() {
             </div>
             <div className={styles.imageColumn} style={{ position: 'relative', minHeight: '500px' }}>
               <Image
-                src="/images/hotel-pool-aerial-real.jpg"
-                alt="A tropical resort pool, representative of the style planned for the Island Rock hotel"
+                src="/images/hotel-lobby.jpg"
+                alt="The hotel lobby and pool deck, in the estate's high-thatch style"
                 fill
                 style={{ objectFit: 'cover', borderRadius: '4px' }}
                 sizes="(max-width: 768px) 100vw, 50vw"
               />
               <div style={{ position: 'absolute', bottom: '8px', left: '8px', background: 'rgba(0,0,0,0.55)', color: 'white', fontSize: '0.65rem', letterSpacing: '0.1em', textTransform: 'uppercase', padding: '0.25rem 0.5rem', borderRadius: '2px' }}>
-                Representative Image
+                Concept Image
               </div>
             </div>
           </div>
@@ -200,12 +206,15 @@ export default function Home() {
             </div>
             <div className={styles.imageColumn} style={{ position: 'relative', minHeight: '500px' }}>
               <Image
-                src="/images/villa-sunset-overview.jpg"
-                alt="The estate at golden hour"
+                src="/images/villa-arrival-2.jpg"
+                alt="A villa arrival court in the estate's high-thatch style"
                 fill
                 style={{ objectFit: 'cover', borderRadius: '4px' }}
                 sizes="(max-width: 768px) 100vw, 50vw"
               />
+              <div style={{ position: 'absolute', bottom: '8px', left: '8px', background: 'rgba(0,0,0,0.55)', color: 'white', fontSize: '0.65rem', letterSpacing: '0.1em', textTransform: 'uppercase', padding: '0.25rem 0.5rem', borderRadius: '2px' }}>
+                Concept Image
+              </div>
             </div>
           </div>
         </ScrollReveal>

@@ -34,8 +34,8 @@ export const FACTS = {
     villas: {
         planned: 100, // see ASSUMPTION note above -- was 150, masterplan draws 100 stands
         standSizeM2: "roughly 28 x 28 m per stand",
-        // Living-area and architecture (thatch vs the renders' flat roofs/stone)
-        // are unconfirmed -- do not assert a specific material or m² range.
+        architecture: "High thatch roofs throughout", // confirmed by the owner, 1 Dec 2026 -- every building on the estate is thatch
+        // Living-area m² is still unconfirmed -- do not assert a specific range.
     },
 
     golf: {
@@ -56,8 +56,9 @@ export const FACTS = {
         position: "At the southern end of the course, beside the first tee",
         elevationM: 35,
         hasHalfwayHouse: true, // separate building at the northern turn
-        // Scale (a compact building vs the larger lounge-and-shop shown in the
-        // renders) is unconfirmed -- do not assert a specific size.
+        // Scale (a compact building vs a larger lounge-and-shop) is still
+        // unconfirmed -- do not assert a specific size. Architecture is thatch,
+        // per FACTS.villas.architecture (applies estate-wide).
     },
 
     hotel: {

@@ -51,13 +51,13 @@ export default async function VillasPage() {
                     <div className={styles.imageColumn} style={{ position: 'relative', minHeight: '400px' }}>
                         <Image
                             src={data.intro_image}
-                            alt="A modern villa exterior, representative of the architectural direction under consideration"
+                            alt="A high-thatch villa exterior with pool, representative of the confirmed architectural direction"
                             fill
                             style={{ objectFit: 'cover' }}
                             sizes="(max-width: 768px) 100vw, 50vw"
                         />
                         <div style={{ position: 'absolute', bottom: '8px', left: '8px', background: 'rgba(0,0,0,0.55)', color: 'white', fontSize: '0.65rem', letterSpacing: '0.1em', textTransform: 'uppercase', padding: '0.25rem 0.5rem', borderRadius: '2px' }}>
-                            Representative Image
+                            Concept Image
                         </div>
                     </div>
                     <div className={styles.textColumn}>
@@ -76,8 +76,8 @@ export default async function VillasPage() {
                     <p className={styles.paragraph} style={{ textAlign: 'center', maxWidth: '640px', margin: '0 auto 2.5rem auto' }}>
                         {FACTS.villas.planned} stands ({FACTS.villas.standSizeM2}) are laid out across the dunes and
                         valley, positioned across a mix of beachfront and golf-course settings, with
-                        layouts tailored to bedroom count and each buyer&apos;s needs.
-                        Architecture, specifications and pricing will be confirmed as plans are finalised.
+                        layouts tailored to bedroom count and each buyer&apos;s needs, all in the estate&apos;s
+                        signature high-thatch style. Specifications and pricing will be confirmed as plans are finalised.
                     </p>
                     <div style={{ textAlign: 'center' }}>
                         <Link href="/contact" className={styles.primaryButton} style={{ display: 'inline-block' }}>
@@ -122,7 +122,7 @@ export default async function VillasPage() {
                     <h3 className={styles.heading} style={{ textAlign: 'center', marginBottom: '3rem' }}>All Villas Include</h3>
                     <div className={styles.featuresGrid}>
                         {[
-                            { title: 'Built for the Coast', desc: 'Materials and finishes selected for longevity in a coastal climate — to be confirmed as architecture is finalised.' },
+                            { title: 'High Thatch Roofs', desc: 'Natural materials and finishes selected for longevity in a coastal climate.' },
                             { title: 'Indoor-Outdoor Flow', desc: 'Large sliding glass doors dissolve the line between living spaces and the deck.' },
                             { title: 'Off-Grid Ready', desc: 'Solar and battery provision, borehole water, and robust build spec for the environment.' },
                             { title: 'Tailored Layouts', desc: 'Bedroom count and layout tailored to each buyer\'s needs, independent of the hotel.' },

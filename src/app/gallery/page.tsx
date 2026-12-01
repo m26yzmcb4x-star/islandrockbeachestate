@@ -9,7 +9,7 @@ import styles from "@/styles/Home.module.css";
 type GalleryImage = {
     src: string;
     alt: string;
-    badge?: "Artist Impression" | "Representative Image";
+    badge?: "Artist Impression" | "Representative Image" | "Concept Image";
 };
 
 type GalleryCategory = {
@@ -20,6 +20,16 @@ type GalleryCategory = {
 };
 
 const categories: GalleryCategory[] = [
+    {
+        id: "estate",
+        heading: "The Estate",
+        note: "Concept renders of Island Rock, in the estate's confirmed high-thatch style. Nothing is built yet.",
+        images: [
+            { src: '/images/estate-aerial-wide.jpg', alt: 'Aerial view of the estate, golf course, villas and coastline', badge: 'Concept Image' },
+            { src: '/images/estate-aerial-close.jpg', alt: 'Closer aerial view of the estate and golf course', badge: 'Concept Image' },
+            { src: '/images/estate-walking-path.jpg', alt: 'A path through the estate toward the golf course and ocean', badge: 'Concept Image' },
+        ],
+    },
     {
         id: "course",
         heading: "The Course",
@@ -32,18 +42,20 @@ const categories: GalleryCategory[] = [
     {
         id: "clubhouse",
         heading: "The Clubhouse",
-        note: "Representative photography of a golf clubhouse elsewhere, not Island Rock's own building.",
+        note: "Concept renders of Island Rock's clubhouse, in the estate's confirmed high-thatch style.",
         images: [
-            { src: '/images/clubhouse-exterior-real.jpg', alt: 'A golf clubhouse overlooking a green at sunset', badge: 'Representative Image' },
+            { src: '/images/clubhouse-lounge.jpg', alt: 'The clubhouse lounge, pro shop and bar', badge: 'Concept Image' },
+            { src: '/images/pro-shop.jpg', alt: 'The golf pro shop', badge: 'Concept Image' },
         ],
     },
     {
         id: "hotel",
         heading: "The Hotel",
-        note: "Representative photography of a tropical resort elsewhere, not Island Rock's own hotel.",
+        note: "Concept renders of Island Rock's hotel, in the estate's confirmed high-thatch style.",
         images: [
-            { src: '/images/hotel-pool-aerial-real.jpg', alt: 'A tropical resort pool among palm trees', badge: 'Representative Image' },
-            { src: '/images/hotel-room-real.jpg', alt: 'A hotel room opening onto an ocean view', badge: 'Representative Image' },
+            { src: '/images/hotel-lobby.jpg', alt: 'The hotel lobby and pool deck', badge: 'Concept Image' },
+            { src: '/images/suite-bedroom-1.jpg', alt: 'A hotel suite opening onto the ocean view', badge: 'Concept Image' },
+            { src: '/images/suite-bedroom-2.jpg', alt: 'A hotel room with an ocean-view balcony', badge: 'Concept Image' },
         ],
     },
     {
@@ -57,10 +69,12 @@ const categories: GalleryCategory[] = [
     {
         id: "villas",
         heading: "The Villas",
-        note: "Images below are representative or indicative concept photography, not completed villa designs.",
+        note: "Concept renders of Island Rock's villas, in the estate's confirmed high-thatch style. A few indicative images are marked separately below.",
         images: [
-            { src: '/images/villa-exterior-real.jpg', alt: 'A modern villa exterior', badge: 'Representative Image' },
-            { src: '/images/villa-living-real.jpg', alt: 'A luxury open-plan living space with pool and ocean view', badge: 'Representative Image' },
+            { src: '/images/villa-golden-hour.jpg', alt: 'A high-thatch villa exterior with pool at golden hour', badge: 'Concept Image' },
+            { src: '/images/villa-arrival-1.jpg', alt: 'A high-thatch villa arrival court', badge: 'Concept Image' },
+            { src: '/images/villa-arrival-2.jpg', alt: 'A high-thatch villa arrival court with vehicle', badge: 'Concept Image' },
+            { src: '/images/villa-plunge-pool.jpg', alt: 'A villa with private plunge pool', badge: 'Concept Image' },
             { src: '/images/villa-aerial-topdown.jpg', alt: 'Top-down aerial of the villa design and layout', badge: 'Artist Impression' },
             { src: '/images/beach-deck-view.jpg', alt: 'View from the deck towards the Indian Ocean', badge: 'Artist Impression' },
             { src: '/images/interior-sunbeams.jpg', alt: 'Natural light streaming into villa interior', badge: 'Artist Impression' },

@@ -32,14 +32,14 @@ export default function InvestmentPage() {
                 <div className={styles.introGrid}>
                     <div className={styles.imageColumn} style={{ position: 'relative', minHeight: '400px' }}>
                         <Image
-                            src="/images/villa-living-real.jpg"
-                            alt="A luxury open-plan living space, representative of the villa interiors under consideration"
+                            src="/images/villa-plunge-pool.jpg"
+                            alt="A villa with private plunge pool, in the estate's high-thatch style"
                             fill
                             style={{ objectFit: 'cover' }}
                             sizes="(max-width: 768px) 100vw, 50vw"
                         />
                         <div style={{ position: 'absolute', bottom: '8px', left: '8px', background: 'rgba(0,0,0,0.55)', color: 'white', fontSize: '0.65rem', letterSpacing: '0.1em', textTransform: 'uppercase', padding: '0.25rem 0.5rem', borderRadius: '2px' }}>
-                            Representative Image
+                            Concept Image
                         </div>
                     </div>
                     <div className={styles.textColumn}>

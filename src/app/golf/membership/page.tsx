@@ -42,12 +42,15 @@ export default function GolfMembershipPage() {
                     </div>
                     <div className={styles.imageColumn} style={{ position: 'relative', minHeight: '360px' }}>
                         <Image
-                            src="/images/new-coastline-aerial.jpg"
-                            alt="Concept image of the course landscape planned for Island Rock Golf Estate"
+                            src="/images/pro-shop.jpg"
+                            alt="The golf pro shop, in the estate's high-thatch style"
                             fill
                             style={{ objectFit: 'cover', borderRadius: '4px' }}
                             sizes="(max-width: 768px) 100vw, 50vw"
                         />
+                        <div style={{ position: 'absolute', bottom: '8px', left: '8px', background: 'rgba(0,0,0,0.55)', color: 'white', fontSize: '0.65rem', letterSpacing: '0.1em', textTransform: 'uppercase', padding: '0.25rem 0.5rem', borderRadius: '2px' }}>
+                            Concept Image
+                        </div>
                     </div>
                 </div>
             </Section>
