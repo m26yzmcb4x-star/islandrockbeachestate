@@ -84,28 +84,14 @@ export default function HotelPage() {
             </Section>
 
             <Section background="white">
-                <div className={styles.container}>
-                    <h3 className={styles.heading} style={{ textAlign: 'center', marginBottom: '0.75rem' }}>Beyond the Pavilion</h3>
-                    <p className={styles.paragraph} style={{ textAlign: 'center', maxWidth: '640px', margin: '0 auto 3rem auto' }}>
+                <div className={styles.container} style={{ maxWidth: '680px', margin: '0 auto', textAlign: 'center' }}>
+                    <h3 className={styles.heading} style={{ marginBottom: '0.75rem' }}>Beyond the Pavilion</h3>
+                    <p className={styles.paragraph} style={{ marginBottom: '1.5rem' }}>
                         The beach restaurant, spa and padel courts, all within a cart ride of the lobby.
                     </p>
-                    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '1.5rem' }}>
-                        {[
-                            { src: '/images/restaurant-cad-aerial.jpg', alt: 'The beach restaurant, a thatch-roofed hall with pools overlooking the ocean', title: 'The Beach Restaurant' },
-                            { src: '/images/spa-pool-exterior.jpg', alt: 'The spa pool deck among the dunes', title: 'The Spa' },
-                            { src: '/images/padel-courts.jpg', alt: 'Padel courts beside the beach', title: 'Padel Courts' },
-                        ].map((img) => (
-                            <div key={img.src} style={{ position: 'relative' }}>
-                                <div style={{ position: 'relative', height: '220px', borderRadius: '4px', overflow: 'hidden' }}>
-                                    <Image src={img.src} alt={img.alt} fill style={{ objectFit: 'cover' }} sizes="(max-width: 768px) 100vw, 33vw" />
-                                    <div style={{ position: 'absolute', bottom: '8px', left: '8px', background: 'rgba(0,0,0,0.55)', color: 'white', fontSize: '0.65rem', letterSpacing: '0.1em', textTransform: 'uppercase', padding: '0.25rem 0.5rem', borderRadius: '2px' }}>
-                                        Concept Image
-                                    </div>
-                                </div>
-                                <p style={{ textAlign: 'center', marginTop: '0.75rem', fontFamily: 'var(--font-heading)', fontSize: '1.05rem' }}>{img.title}</p>
-                            </div>
-                        ))}
-                    </div>
+                    <Link href="/dining" className={styles.primaryButton} style={{ display: 'inline-block' }}>
+                        See Dining &amp; Leisure
+                    </Link>
                 </div>
             </Section>
 

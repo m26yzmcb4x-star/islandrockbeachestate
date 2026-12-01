@@ -36,7 +36,11 @@ export default function Navigation() {
         },
         { name: "Investment", href: "/investment" },
         { name: "Villas", href: "/villas" },
-        { name: "Hotel", href: "/hotel" },
+        {
+            name: "Hotel", href: "/hotel", children: [
+                { name: "Dining & Leisure", href: "/dining" },
+            ]
+        },
         {
             name: "Estate", href: "/", children: [
                 { name: "Masterplan", href: "/masterplan" },
