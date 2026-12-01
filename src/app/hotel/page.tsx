@@ -9,7 +9,7 @@ import { FACTS } from "@/lib/facts";
 
 export const metadata: Metadata = {
     title: "The Hotel | Island Rock Golf Estate, Mozambique",
-    description: `A ${FACTS.hotel.rooms}-room beachfront hotel at Island Rock Golf Estate, on the beach at the estate's southern tip in Jangamo, Mozambique. Currently in development.`,
+    description: `A ${FACTS.hotel.keys}-key beachfront hotel at Island Rock Golf Estate, built as thatch-roofed pavilions on the beach at the estate's southern tip in Jangamo, Mozambique. Currently in development.`,
     keywords: ["Mozambique hotel", "Jangamo hotel", "beachfront hotel Mozambique", "golf estate hotel", "Inhambane accommodation"],
     openGraph: { url: "https://islandrockestate.com/hotel" },
 };
@@ -27,7 +27,7 @@ export default function HotelPage() {
 
             {/* Development notice */}
             <div style={{ background: 'var(--color-charcoal)', color: 'white', textAlign: 'center', padding: '0.85rem 2rem', fontSize: '0.78rem', letterSpacing: '0.18em', textTransform: 'uppercase' }}>
-                Concept Stage &nbsp;·&nbsp; {FACTS.hotel.rooms} Rooms Planned &nbsp;·&nbsp;{' '}
+                Concept Stage &nbsp;·&nbsp; {FACTS.hotel.keys} Keys Planned &nbsp;·&nbsp;{' '}
                 <Link href="/contact" style={{ color: 'inherit', textDecoration: 'underline', textUnderlineOffset: '3px' }}>Register your interest</Link>
             </div>
 
@@ -35,20 +35,19 @@ export default function HotelPage() {
                 <div className={styles.introGrid}>
                     <div className={styles.textColumn}>
                         <span className={styles.sectionTitle}>The Concept</span>
-                        <h2 className={styles.heading}>Stay, Play, Unwind</h2>
+                        <h2 className={styles.heading}>Pavilions Along the Dune</h2>
                         <p className={styles.paragraph}>
-                            {FACTS.hotel.position}. A place to arrive for a weekend of golf, stay for the
-                            ocean, and leave already planning a return.
+                            {FACTS.hotel.position}: {FACTS.hotel.structure.toLowerCase()}. {FACTS.hotel.rating}.
                             <br /><br />
-                            Rooms and suites are being designed to open to sea breezes, with dining and
-                            spa that draw on the estate&apos;s coastal setting. See its position on the{' '}
-                            <Link href="/masterplan" className={styles.link}>Masterplan</Link>.
+                            Each thatch-roofed pavilion opens to sea breezes, with the beach restaurant,
+                            spa and padel courts drawing on the estate&apos;s coastal setting. See its
+                            position on the <Link href="/masterplan" className={styles.link}>Masterplan</Link>.
                         </p>
                     </div>
                     <div className={styles.imageColumn} style={{ position: 'relative', minHeight: '400px' }}>
                         <Image
-                            src="/images/suite-bedroom-2.jpg"
-                            alt="A hotel room opening onto an ocean-view balcony, in the estate's high-thatch style"
+                            src="/images/hotel-village-aerial.jpg"
+                            alt="Aerial view of the hotel's thatch pavilions branching along the dune above the beach"
                             fill
                             style={{ objectFit: 'cover', borderRadius: '4px' }}
                             sizes="(max-width: 768px) 100vw, 50vw"
@@ -65,22 +64,48 @@ export default function HotelPage() {
                     <h3 className={styles.heading} style={{ textAlign: 'center', marginBottom: '3rem' }}>What to Expect</h3>
                     <div className={styles.featuresGrid}>
                         <div className={styles.featureCard}>
-                            <h4 className={styles.featureTitle}>{FACTS.hotel.rooms} Rooms</h4>
-                            <p>Reception, pool, rooms and spa all drawn on the current masterplan.</p>
+                            <h4 className={styles.featureTitle}>{FACTS.hotel.keys} Keys, Two Phases</h4>
+                            <p>{FACTS.hotel.structure}.</p>
                         </div>
                         <div className={styles.featureCard}>
-                            <h4 className={styles.featureTitle}>Dining &amp; Spa</h4>
-                            <p>Coastal-inspired dining, a relaxed bar, and a spa built for slow mornings.</p>
+                            <h4 className={styles.featureTitle}>Beach Restaurant &amp; Spa</h4>
+                            <p>{FACTS.restaurant.description}, alongside {FACTS.amenities.spa.toLowerCase()} and {FACTS.amenities.padel.toLowerCase()}.</p>
                         </div>
                         <div className={styles.featureCard}>
-                            <h4 className={styles.featureTitle}>Golf &amp; Leisure Packages</h4>
-                            <p>Stay-and-play packages linking the hotel to the course, reef and beach.</p>
+                            <h4 className={styles.featureTitle}>Heliport &amp; Fuel Station</h4>
+                            <p>{FACTS.amenities.heliport}.</p>
                         </div>
                     </div>
                     <p className={styles.paragraph} style={{ textAlign: 'center', marginTop: '2.5rem', maxWidth: '640px', marginLeft: 'auto', marginRight: 'auto' }}>
                         Rates and opening dates will be confirmed closer to launch. This page accepts
                         registrations of interest only — there is no booking yet.
                     </p>
+                </div>
+            </Section>
+
+            <Section background="white">
+                <div className={styles.container}>
+                    <h3 className={styles.heading} style={{ textAlign: 'center', marginBottom: '0.75rem' }}>Beyond the Pavilion</h3>
+                    <p className={styles.paragraph} style={{ textAlign: 'center', maxWidth: '640px', margin: '0 auto 3rem auto' }}>
+                        The beach restaurant, spa and padel courts, all within a cart ride of the lobby.
+                    </p>
+                    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '1.5rem' }}>
+                        {[
+                            { src: '/images/restaurant-beachfront.jpg', alt: 'The beach restaurant, a thatch-roofed hall with pools overlooking the ocean', title: 'The Beach Restaurant' },
+                            { src: '/images/spa-pool-exterior.jpg', alt: 'The spa pool deck among the dunes', title: 'The Spa' },
+                            { src: '/images/padel-courts.jpg', alt: 'Padel courts beside the beach', title: 'Padel Courts' },
+                        ].map((img) => (
+                            <div key={img.src} style={{ position: 'relative' }}>
+                                <div style={{ position: 'relative', height: '220px', borderRadius: '4px', overflow: 'hidden' }}>
+                                    <Image src={img.src} alt={img.alt} fill style={{ objectFit: 'cover' }} sizes="(max-width: 768px) 100vw, 33vw" />
+                                    <div style={{ position: 'absolute', bottom: '8px', left: '8px', background: 'rgba(0,0,0,0.55)', color: 'white', fontSize: '0.65rem', letterSpacing: '0.1em', textTransform: 'uppercase', padding: '0.25rem 0.5rem', borderRadius: '2px' }}>
+                                        Concept Image
+                                    </div>
+                                </div>
+                                <p style={{ textAlign: 'center', marginTop: '0.75rem', fontFamily: 'var(--font-heading)', fontSize: '1.05rem' }}>{img.title}</p>
+                            </div>
+                        ))}
+                    </div>
                 </div>
             </Section>
 

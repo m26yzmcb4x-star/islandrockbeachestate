@@ -7,7 +7,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { TrendingUp, Globe, Shield } from "lucide-react";
 import InvestmentBriefCapture from "@/components/InvestmentBriefCapture";
-import { FACTS } from "@/lib/facts";
+import { FACTS, formatUSD } from "@/lib/facts";
 
 export const metadata: Metadata = {
     title: "Investment Opportunity | Island Rock Golf Estate, Mozambique",
@@ -62,9 +62,8 @@ export default function InvestmentPage() {
                     <h3 className={styles.heading} style={{ textAlign: 'center', marginBottom: '0.75rem' }}>What&apos;s Planned</h3>
                     <p className={styles.paragraph} style={{ textAlign: 'center', maxWidth: '640px', margin: '0 auto 3rem auto' }}>
                         A {FACTS.sizeHectares}-hectare golf, residential and hotel estate — a full {FACTS.golf.holes}-hole
-                        course, {FACTS.villas.planned} villa stands ({FACTS.villas.standSizeM2}, tailored to bedrooms
-                        and client needs), and a {FACTS.hotel.rooms}-room beachfront hotel. All currently at concept stage.
-                        Villa architecture, specifications and pricing will be confirmed as the estate is finalised.
+                        course, {FACTS.villas.planned} thatch-roofed villas, and a {FACTS.hotel.keys}-key beachfront
+                        hotel built as {FACTS.hotel.structure.toLowerCase()}. All currently at concept stage.
                     </p>
                     <div style={{ textAlign: 'center' }}>
                         <Link href="/contact" className={styles.primaryButton} style={{ display: 'inline-block' }}>
@@ -83,8 +82,8 @@ export default function InvestmentPage() {
                             <Shield size={32} strokeWidth={1.5} className={styles.cardIcon} color="#4A6C6F" />
                             <h4 className={styles.featureTitle}>Government-Backed Golf Zone</h4>
                             <p>
-                                Mozambique&apos;s Council of Ministers approved a special golf tourism zone in
-                                Inhambane, covering areas including Jangamo, in August 2026.{' '}
+                                Island Rock sits inside {FACTS.government.zoneDecree}, and carries{' '}
+                                {FACTS.government.ministerLetter}.{' '}
                                 <a href={FACTS.golfZoneSource} target="_blank" rel="noopener noreferrer" style={{ color: 'inherit', textDecoration: 'underline' }}>Source</a>
                             </p>
                         </div>
@@ -99,6 +98,28 @@ export default function InvestmentPage() {
                             <p>A single developer-owned and operated golf course anchors the estate&apos;s hotel and villa value.</p>
                         </div>
                     </div>
+                </div>
+            </Section>
+
+            {/* Villa Pricing */}
+            <Section background="stone">
+                <div className={styles.container}>
+                    <h3 className={styles.heading} style={{ textAlign: 'center', marginBottom: '0.75rem' }}>Villa Pricing</h3>
+                    <p className={styles.paragraph} style={{ textAlign: 'center', maxWidth: '640px', margin: '0 auto 3rem auto' }}>
+                        Recommended prices, plus the interior package. Each villa comes with a pool, solar and battery, on a shared sewage plant.
+                    </p>
+                    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '1.5rem' }}>
+                        {FACTS.villas.types.map((t) => (
+                            <div key={t.bedrooms} style={{ background: 'white', padding: '2rem 1.5rem', borderRadius: '4px', textAlign: 'center' }}>
+                                <p style={{ fontFamily: 'var(--font-heading)', fontSize: '1.3rem', marginBottom: '0.4rem' }}>{t.bedrooms}-Bedroom</p>
+                                <p style={{ fontSize: '0.85rem', opacity: 0.7, marginBottom: '1rem' }}>{t.areaM2} m² · {t.count} units</p>
+                                <p style={{ fontFamily: 'var(--font-heading)', fontSize: '1.4rem' }}>From {formatUSD(t.priceUSD)}</p>
+                            </div>
+                        ))}
+                    </div>
+                    <p style={{ textAlign: 'center', fontSize: '0.78rem', opacity: 0.6, marginTop: '1.5rem' }}>
+                        {FACTS.villas.standNote}
+                    </p>
                 </div>
             </Section>
 

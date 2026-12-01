@@ -6,11 +6,11 @@ import styles from "@/styles/Home.module.css";
 import Link from "next/link";
 import { getPageContent } from "@/lib/cms";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
-import { FACTS } from "@/lib/facts";
+import { FACTS, formatUSD } from "@/lib/facts";
 
 export const metadata: Metadata = {
     title: "The Villas | Island Rock Golf Estate, Mozambique",
-    description: `${FACTS.villas.planned} villa stands planned at Island Rock Golf Estate (${FACTS.villas.standSizeM2}), tailored to bedrooms and client needs, across beach and golf-course positions.`,
+    description: `${FACTS.villas.planned} high-thatch villas planned at Island Rock Golf Estate — 2, 4 and 8-bedroom units from ${formatUSD(FACTS.villas.types[0].priceUSD)}, across beach and golf-course positions.`,
     keywords: ["Mozambique golf villas", "beachfront villas", "Jangamo villas", "luxury villa design", "coastal architecture"],
     openGraph: { url: "https://islandrockestate.com/villas" },
 };
@@ -68,16 +68,27 @@ export default async function VillasPage() {
                 </div>
             </Section>
 
-            {/* Villa Positions */}
+            {/* Villa Types */}
             <Section background="sand">
                 <div>
                     <span className={styles.sectionTitle} style={{ display: 'block', textAlign: 'center', marginBottom: '0.75rem' }}>Tailored to You</span>
-                    <h2 className={styles.heading} style={{ textAlign: 'center', marginBottom: '1rem' }}>{FACTS.villas.planned} Villa Stands, Built to Fit</h2>
+                    <h2 className={styles.heading} style={{ textAlign: 'center', marginBottom: '1rem' }}>{FACTS.villas.planned} Villas, Three Configurations</h2>
                     <p className={styles.paragraph} style={{ textAlign: 'center', maxWidth: '640px', margin: '0 auto 2.5rem auto' }}>
-                        {FACTS.villas.planned} stands ({FACTS.villas.standSizeM2}) are laid out across the dunes and
-                        valley, positioned across a mix of beachfront and golf-course settings, with
-                        layouts tailored to bedroom count and each buyer&apos;s needs, all in the estate&apos;s
-                        signature high-thatch style. Specifications and pricing will be confirmed as plans are finalised.
+                        Laid out across the dunes and valley, in a mix of beachfront and golf-course
+                        positions, all in the estate&apos;s signature high-thatch style. Each villa comes
+                        with a pool, solar and battery, on a shared sewage plant.
+                    </p>
+                    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '1.5rem', maxWidth: '900px', margin: '0 auto 2.5rem auto' }}>
+                        {FACTS.villas.types.map((t) => (
+                            <div key={t.bedrooms} style={{ background: 'white', padding: '2rem 1.5rem', borderRadius: '4px', textAlign: 'center' }}>
+                                <p style={{ fontFamily: 'var(--font-heading)', fontSize: '1.3rem', marginBottom: '0.4rem' }}>{t.bedrooms}-Bedroom</p>
+                                <p style={{ fontSize: '0.85rem', opacity: 0.7, marginBottom: '1rem' }}>{t.areaM2} m² · {t.count} villas</p>
+                                <p style={{ fontFamily: 'var(--font-heading)', fontSize: '1.4rem' }}>From {formatUSD(t.priceUSD)}</p>
+                            </div>
+                        ))}
+                    </div>
+                    <p style={{ textAlign: 'center', fontSize: '0.78rem', opacity: 0.6, marginBottom: '2rem', maxWidth: '640px', marginLeft: 'auto', marginRight: 'auto' }}>
+                        Recommended prices, plus the interior package. {FACTS.villas.standNote}
                     </p>
                     <div style={{ textAlign: 'center' }}>
                         <Link href="/contact" className={styles.primaryButton} style={{ display: 'inline-block' }}>

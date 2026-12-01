@@ -55,7 +55,7 @@ export default function MasterplanPage() {
                         </div>
                         <div className={styles.featureCard}>
                             <h4 className={styles.featureTitle}>{FACTS.villas.planned} Stands</h4>
-                            <p>Laid out across the dunes and valley, each {FACTS.villas.standSizeM2}.</p>
+                            <p>Laid out across the dunes and valley — 40 two-bedroom, 40 four-bedroom and 20 eight-bedroom.</p>
                         </div>
                     </div>
                     <p className={styles.paragraph} style={{ textAlign: 'center', marginTop: '2.5rem', maxWidth: '680px', marginLeft: 'auto', marginRight: 'auto' }}>

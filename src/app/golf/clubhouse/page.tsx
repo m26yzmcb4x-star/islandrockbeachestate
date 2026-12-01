@@ -77,8 +77,25 @@ export default function GolfClubhousePage() {
                         </div>
                     </div>
                     <p className={styles.paragraph} style={{ textAlign: 'center', marginTop: '2.5rem', maxWidth: '640px', marginLeft: 'auto', marginRight: 'auto' }}>
-                        The clubhouse&apos;s final scale and design will be published as plans are confirmed.
+                        {FACTS.clubhouse.areaM2}.
                     </p>
+                </div>
+            </Section>
+
+            <Section background="white">
+                <div className={styles.container} style={{ maxWidth: '900px', margin: '0 auto', position: 'relative' }}>
+                    <div style={{ position: 'relative', minHeight: '340px', borderRadius: '4px', overflow: 'hidden' }}>
+                        <Image
+                            src="/images/clubhouse-estate-aerial.jpg"
+                            alt="Aerial view of the thatch-roofed clubhouse beside the fairway, villas and beach"
+                            fill
+                            style={{ objectFit: 'cover' }}
+                            sizes="(max-width: 768px) 100vw, 900px"
+                        />
+                        <div style={{ position: 'absolute', bottom: '8px', left: '8px', background: 'rgba(0,0,0,0.55)', color: 'white', fontSize: '0.65rem', letterSpacing: '0.1em', textTransform: 'uppercase', padding: '0.25rem 0.5rem', borderRadius: '2px' }}>
+                            Concept Image
+                        </div>
+                    </div>
                 </div>
             </Section>
 

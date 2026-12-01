@@ -18,7 +18,7 @@ export default function Home() {
       />
 
       <div style={{ background: 'var(--color-charcoal)', color: 'white', textAlign: 'center', padding: '0.85rem 2rem', fontSize: '0.78rem', letterSpacing: '0.18em', textTransform: 'uppercase' }}>
-        Concept Stage &nbsp;·&nbsp; {FACTS.sizeHectares} Hectares &nbsp;·&nbsp; <strong>{FACTS.golf.holes} Holes &middot; {FACTS.villas.planned} Villas &middot; {FACTS.hotel.rooms}-Room Hotel</strong> &mdash;{' '}
+        Concept Stage &nbsp;·&nbsp; {FACTS.sizeHectares} Hectares &nbsp;·&nbsp; <strong>{FACTS.golf.holes} Holes &middot; {FACTS.villas.planned} Villas &middot; {FACTS.hotel.keys}-Key Hotel</strong> &mdash;{' '}
         <Link href="/contact" style={{ color: 'inherit', textDecoration: 'underline', textUnderlineOffset: '3px' }}>Register your interest</Link>
       </div>
 
@@ -134,10 +134,10 @@ export default function Home() {
           <div className={styles.introGrid}>
             <div className={styles.textColumn}>
               <span className={styles.sectionTitle}>The Hotel</span>
-              <h3 className={styles.heading}>{FACTS.hotel.rooms} Rooms on the Beach</h3>
+              <h3 className={styles.heading}>{FACTS.hotel.keys} Keys, Pavilions on the Dune</h3>
               <p className={styles.paragraph}>
-                At the estate&apos;s southern tip, on the beach — rooms, dining and spa drawing on the
-                estate&apos;s coastal setting.
+                {FACTS.hotel.structure}, at the estate&apos;s southern tip — a beach restaurant, spa
+                and padel drawing on the estate&apos;s coastal setting.
                 <br /><br />
                 <strong>In development — join the priority list.</strong>
               </p>

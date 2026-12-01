@@ -4,7 +4,7 @@ import Section from "@/components/Section";
 import styles from "@/styles/Home.module.css";
 import Link from "next/link";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
-import { FACTS } from "@/lib/facts";
+import { FACTS, formatUSD } from "@/lib/facts";
 
 export const metadata: Metadata = {
     title: "FAQ — Ownership, Investment & Access | Island Rock Golf Estate",
@@ -57,8 +57,9 @@ export default function FAQPage() {
                         <div className={styles.faqItem} style={{ marginBottom: '2.5rem' }}>
                             <h4 className={styles.featureTitle} style={{ fontSize: '1.2rem', marginBottom: '0.8rem' }}>Can I rent out my villa?</h4>
                             <p className={styles.paragraph} style={{ fontSize: '1rem', lineHeight: '1.7', maxWidth: '100%' }}>
-                                Villa rental will be separate from the hotel. The exact mechanism is still being finalised —
-                                register your interest and we will update you once it is confirmed.
+                                Yes, optionally. Owners may place their villa in a rental pool run through
+                                the hotel operator, for a monthly levy — register your interest for full
+                                terms once they are confirmed.
                             </p>
                         </div>
 
@@ -87,17 +88,20 @@ export default function FAQPage() {
                         <div className={styles.faqItem} style={{ marginBottom: '2.5rem' }}>
                             <h4 className={styles.featureTitle} style={{ fontSize: '1.2rem', marginBottom: '0.8rem' }}>How many rooms will the hotel have?</h4>
                             <p className={styles.paragraph} style={{ fontSize: '1rem', lineHeight: '1.7', maxWidth: '100%' }}>
-                                {FACTS.hotel.rooms} rooms, planned on the beach at the estate&apos;s southern
-                                tip. No operator has been confirmed yet, and there is no booking available —
+                                {FACTS.hotel.keys} keys, in {FACTS.hotel.structure.toLowerCase()}. No operator
+                                has been confirmed yet, and there is no booking available —
                                 registration of interest only.
                             </p>
                         </div>
 
                         <div className={styles.faqItem} style={{ marginBottom: '2.5rem' }}>
-                            <h4 className={styles.featureTitle} style={{ fontSize: '1.2rem', marginBottom: '0.8rem' }}>How many villas are planned?</h4>
+                            <h4 className={styles.featureTitle} style={{ fontSize: '1.2rem', marginBottom: '0.8rem' }}>How many villas are planned, and what do they cost?</h4>
                             <p className={styles.paragraph} style={{ fontSize: '1rem', lineHeight: '1.7', maxWidth: '100%' }}>
-                                {FACTS.villas.planned} villa stands are laid out on the current masterplan,
-                                each {FACTS.villas.standSizeM2}. See the full layout on the{' '}
+                                {FACTS.villas.planned} units: 40 two-bedroom (220 m²), 40 four-bedroom
+                                (355 m²) and 20 eight-bedroom (550 m²), each with a pool, solar and battery.
+                                Recommended prices are from {formatUSD(FACTS.villas.types[0].priceUSD)},{' '}
+                                {formatUSD(FACTS.villas.types[1].priceUSD)} and {formatUSD(FACTS.villas.types[2].priceUSD)}{' '}
+                                respectively, plus the interior package. See the full layout on the{' '}
                                 <Link href="/masterplan">Masterplan</Link>.
                             </p>
                         </div>
@@ -150,7 +154,7 @@ function FAQJsonLd() {
                 "name": "Can I rent out my villa?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Villa rental will be separate from the hotel. The exact mechanism is still being finalised — register your interest and we will update you once it is confirmed."
+                    "text": "Yes, optionally. Owners may place their villa in a rental pool run through the hotel operator, for a monthly levy — register your interest for full terms once they are confirmed."
                 }
             },
             {
@@ -174,15 +178,15 @@ function FAQJsonLd() {
                 "name": "How many rooms will the hotel have?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": `${FACTS.hotel.rooms} rooms, planned on the beach at the estate's southern tip. No operator has been confirmed yet, and there is no booking available — registration of interest only.`
+                    "text": `${FACTS.hotel.keys} keys, in ${FACTS.hotel.structure.toLowerCase()}. No operator has been confirmed yet, and there is no booking available — registration of interest only.`
                 }
             },
             {
                 "@type": "Question",
-                "name": "How many villas are planned?",
+                "name": "How many villas are planned, and what do they cost?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": `${FACTS.villas.planned} villa stands are laid out on the current masterplan, each ${FACTS.villas.standSizeM2}.`
+                    "text": `${FACTS.villas.planned} units: 40 two-bedroom (220 m²), 40 four-bedroom (355 m²) and 20 eight-bedroom (550 m²), each with a pool, solar and battery. Recommended prices are from ${formatUSD(FACTS.villas.types[0].priceUSD)}, ${formatUSD(FACTS.villas.types[1].priceUSD)} and ${formatUSD(FACTS.villas.types[2].priceUSD)} respectively, plus the interior package.`
                 }
             }
         ]

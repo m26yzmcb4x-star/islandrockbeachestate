@@ -49,14 +49,14 @@ export default function GolfCoursePage() {
                 <div className={styles.introGrid}>
                     <div className={styles.imageColumn} style={{ position: 'relative', minHeight: '360px' }}>
                         <Image
-                            src="/images/golf-hole-coastal.jpg"
-                            alt="A coastal golf hole, representative of the dune-top setting planned for holes 1 and 2"
+                            src="/images/golf-tee-shot.jpg"
+                            alt="A tee shot on the dune-top fairway, with the clubhouse and ocean beyond"
                             fill
                             style={{ objectFit: 'cover', borderRadius: '4px' }}
                             sizes="(max-width: 768px) 100vw, 50vw"
                         />
                         <div style={{ position: 'absolute', bottom: '8px', left: '8px', background: 'rgba(0,0,0,0.55)', color: 'white', fontSize: '0.65rem', letterSpacing: '0.1em', textTransform: 'uppercase', padding: '0.25rem 0.5rem', borderRadius: '2px' }}>
-                            Representative Image
+                            Concept Image
                         </div>
                     </div>
                     <div className={styles.textColumn}>
@@ -76,7 +76,7 @@ export default function GolfCoursePage() {
                         <h3 className={styles.heading}>Down Into the Valley</h3>
                         <p className={styles.paragraph}>
                             From the dune top, the course turns inland: hole 3 {FACTS.golf.notableHoles.hole3} —
-                            a drop of more than 40 metres, the first big change of elevation on the round.
+                            the first big change of elevation on the round.
                         </p>
                     </div>
                     <div className={styles.imageColumn} style={{ position: 'relative', minHeight: '360px' }}>

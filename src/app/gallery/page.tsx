@@ -33,8 +33,9 @@ const categories: GalleryCategory[] = [
     {
         id: "course",
         heading: "The Course",
-        note: "Representative photography of coastal golf elsewhere, not Island Rock's own course. Renders of the actual routing are coming once the design is finalised.",
+        note: "Concept renders of Island Rock's own course, in the estate's confirmed high-thatch style, alongside representative photography of coastal golf elsewhere for settings not yet rendered.",
         images: [
+            { src: '/images/golf-tee-shot.jpg', alt: 'A tee shot on the dune-top fairway, with the clubhouse and ocean beyond', badge: 'Concept Image' },
             { src: '/images/golf-hole-coastal.jpg', alt: 'A coastal golf hole with ocean view', badge: 'Representative Image' },
             { src: '/images/golf-hole-valley.jpg', alt: 'A green with an ocean backdrop', badge: 'Representative Image' },
         ],
@@ -44,6 +45,7 @@ const categories: GalleryCategory[] = [
         heading: "The Clubhouse",
         note: "Concept renders of Island Rock's clubhouse, in the estate's confirmed high-thatch style.",
         images: [
+            { src: '/images/clubhouse-estate-aerial.jpg', alt: 'Aerial view of the thatch-roofed clubhouse beside the fairway, villas and beach', badge: 'Concept Image' },
             { src: '/images/clubhouse-lounge.jpg', alt: 'The clubhouse lounge, pro shop and bar', badge: 'Concept Image' },
             { src: '/images/pro-shop.jpg', alt: 'The golf pro shop', badge: 'Concept Image' },
         ],
@@ -53,6 +55,7 @@ const categories: GalleryCategory[] = [
         heading: "The Hotel",
         note: "Concept renders of Island Rock's hotel, in the estate's confirmed high-thatch style.",
         images: [
+            { src: '/images/hotel-village-aerial.jpg', alt: "Aerial view of the hotel's thatch pavilions branching along the dune above the beach", badge: 'Concept Image' },
             { src: '/images/hotel-lobby.jpg', alt: 'The hotel lobby and pool deck', badge: 'Concept Image' },
             { src: '/images/suite-bedroom-1.jpg', alt: 'A hotel suite opening onto the ocean view', badge: 'Concept Image' },
             { src: '/images/suite-bedroom-2.jpg', alt: 'A hotel room with an ocean-view balcony', badge: 'Concept Image' },
@@ -61,9 +64,28 @@ const categories: GalleryCategory[] = [
     {
         id: "dining",
         heading: "Dining",
-        note: "Representative photography of seaside dining elsewhere.",
+        note: "Concept renders of the beach restaurant, in the estate's confirmed high-thatch style, alongside representative photography of seaside dining elsewhere.",
         images: [
+            { src: '/images/restaurant-beachfront.jpg', alt: 'The beach restaurant, a thatch-roofed hall with pools overlooking the ocean', badge: 'Concept Image' },
+            { src: '/images/restaurant-pools-deck.jpg', alt: 'The beach restaurant deck and pools at sunset', badge: 'Concept Image' },
             { src: '/images/restaurant-terrace-real.jpg', alt: 'A table set for dining on a seaside terrace', badge: 'Representative Image' },
+        ],
+    },
+    {
+        id: "spa",
+        heading: "The Spa",
+        note: "Concept renders of the estate's spa, in the estate's confirmed high-thatch style.",
+        images: [
+            { src: '/images/spa-pool-exterior.jpg', alt: 'The spa pool deck among the dunes', badge: 'Concept Image' },
+            { src: '/images/spa-treatment-room.jpg', alt: 'A spa treatment room opening onto the garden', badge: 'Concept Image' },
+        ],
+    },
+    {
+        id: "padel",
+        heading: "Padel",
+        note: "Concept render of the estate's padel courts, in the estate's confirmed high-thatch style.",
+        images: [
+            { src: '/images/padel-courts.jpg', alt: 'Padel courts beside the beach', badge: 'Concept Image' },
         ],
     },
     {
