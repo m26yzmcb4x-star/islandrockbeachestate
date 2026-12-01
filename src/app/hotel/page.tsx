@@ -91,7 +91,7 @@ export default function HotelPage() {
                     </p>
                     <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '1.5rem' }}>
                         {[
-                            { src: '/images/restaurant-beachfront.jpg', alt: 'The beach restaurant, a thatch-roofed hall with pools overlooking the ocean', title: 'The Beach Restaurant' },
+                            { src: '/images/restaurant-cad-aerial.jpg', alt: 'The beach restaurant, a thatch-roofed hall with pools overlooking the ocean', title: 'The Beach Restaurant' },
                             { src: '/images/spa-pool-exterior.jpg', alt: 'The spa pool deck among the dunes', title: 'The Spa' },
                             { src: '/images/padel-courts.jpg', alt: 'Padel courts beside the beach', title: 'Padel Courts' },
                         ].map((img) => (

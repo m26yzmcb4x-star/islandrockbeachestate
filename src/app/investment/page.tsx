@@ -110,10 +110,24 @@ export default function InvestmentPage() {
                     </p>
                     <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '1.5rem' }}>
                         {FACTS.villas.types.map((t) => (
-                            <div key={t.bedrooms} style={{ background: 'white', padding: '2rem 1.5rem', borderRadius: '4px', textAlign: 'center' }}>
-                                <p style={{ fontFamily: 'var(--font-heading)', fontSize: '1.3rem', marginBottom: '0.4rem' }}>{t.bedrooms}-Bedroom</p>
-                                <p style={{ fontSize: '0.85rem', opacity: 0.7, marginBottom: '1rem' }}>{t.areaM2} m² · {t.count} units</p>
-                                <p style={{ fontFamily: 'var(--font-heading)', fontSize: '1.4rem' }}>From {formatUSD(t.priceUSD)}</p>
+                            <div key={t.bedrooms} style={{ background: 'white', borderRadius: '4px', overflow: 'hidden', textAlign: 'center' }}>
+                                <div style={{ position: 'relative', height: '160px' }}>
+                                    <Image
+                                        src={`/images/villa-${t.bedrooms}bed-photoreal.jpg`}
+                                        alt={`A ${t.bedrooms}-bedroom villa, in the estate's high-thatch style`}
+                                        fill
+                                        style={{ objectFit: 'cover' }}
+                                        sizes="(max-width: 768px) 100vw, 300px"
+                                    />
+                                    <div style={{ position: 'absolute', bottom: '6px', left: '6px', background: 'rgba(0,0,0,0.55)', color: 'white', fontSize: '0.6rem', letterSpacing: '0.1em', textTransform: 'uppercase', padding: '0.2rem 0.4rem', borderRadius: '2px' }}>
+                                        Concept Image
+                                    </div>
+                                </div>
+                                <div style={{ padding: '1.5rem 1.5rem 2rem 1.5rem' }}>
+                                    <p style={{ fontFamily: 'var(--font-heading)', fontSize: '1.3rem', marginBottom: '0.4rem' }}>{t.bedrooms}-Bedroom</p>
+                                    <p style={{ fontSize: '0.85rem', opacity: 0.7, marginBottom: '1rem' }}>{t.areaM2} m² · {t.count} units</p>
+                                    <p style={{ fontFamily: 'var(--font-heading)', fontSize: '1.4rem' }}>From {formatUSD(t.priceUSD)}</p>
+                                </div>
                             </div>
                         ))}
                     </div>

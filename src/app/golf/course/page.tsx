@@ -81,14 +81,14 @@ export default function GolfCoursePage() {
                     </div>
                     <div className={styles.imageColumn} style={{ position: 'relative', minHeight: '360px' }}>
                         <Image
-                            src="/images/golf-hole-valley.jpg"
-                            alt="A green with an ocean backdrop, representative of the valley setting planned for hole 3"
+                            src="/images/golf-hole3-cad.jpg"
+                            alt="Hole 3, rendered from the exact surveyed dune and valley terrain"
                             fill
                             style={{ objectFit: 'cover', borderRadius: '4px' }}
                             sizes="(max-width: 768px) 100vw, 50vw"
                         />
                         <div style={{ position: 'absolute', bottom: '8px', left: '8px', background: 'rgba(0,0,0,0.55)', color: 'white', fontSize: '0.65rem', letterSpacing: '0.1em', textTransform: 'uppercase', padding: '0.25rem 0.5rem', borderRadius: '2px' }}>
-                            Representative Image
+                            Concept Image
                         </div>
                     </div>
                 </div>

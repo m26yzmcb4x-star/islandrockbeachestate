@@ -36,8 +36,8 @@ const categories: GalleryCategory[] = [
         note: "Concept renders of Island Rock's own course, in the estate's confirmed high-thatch style, alongside representative photography of coastal golf elsewhere for settings not yet rendered.",
         images: [
             { src: '/images/golf-tee-shot.jpg', alt: 'A tee shot on the dune-top fairway, with the clubhouse and ocean beyond', badge: 'Concept Image' },
+            { src: '/images/golf-hole3-cad.jpg', alt: 'Hole 3, rendered from the exact surveyed dune and valley terrain', badge: 'Concept Image' },
             { src: '/images/golf-hole-coastal.jpg', alt: 'A coastal golf hole with ocean view', badge: 'Representative Image' },
-            { src: '/images/golf-hole-valley.jpg', alt: 'A green with an ocean backdrop', badge: 'Representative Image' },
         ],
     },
     {
@@ -66,7 +66,8 @@ const categories: GalleryCategory[] = [
         heading: "Dining",
         note: "Concept renders of the beach restaurant, in the estate's confirmed high-thatch style, alongside representative photography of seaside dining elsewhere.",
         images: [
-            { src: '/images/restaurant-beachfront.jpg', alt: 'The beach restaurant, a thatch-roofed hall with pools overlooking the ocean', badge: 'Concept Image' },
+            { src: '/images/restaurant-cad-aerial.jpg', alt: 'The beach restaurant, a thatch-roofed hall with pools overlooking the ocean', badge: 'Concept Image' },
+            { src: '/images/restaurant-cad-sea-view.jpg', alt: 'The beach restaurant decks and pools, seen from over the sea', badge: 'Concept Image' },
             { src: '/images/restaurant-pools-deck.jpg', alt: 'The beach restaurant deck and pools at sunset', badge: 'Concept Image' },
             { src: '/images/restaurant-terrace-real.jpg', alt: 'A table set for dining on a seaside terrace', badge: 'Representative Image' },
         ],
@@ -93,6 +94,9 @@ const categories: GalleryCategory[] = [
         heading: "The Villas",
         note: "Concept renders of Island Rock's villas, in the estate's confirmed high-thatch style. A few indicative images are marked separately below.",
         images: [
+            { src: '/images/villa-2bed-photoreal.jpg', alt: 'A 2-bedroom villa, in the estate\'s high-thatch style', badge: 'Concept Image' },
+            { src: '/images/villa-4bed-photoreal.jpg', alt: 'A 4-bedroom villa, in the estate\'s high-thatch style', badge: 'Concept Image' },
+            { src: '/images/villa-8bed-photoreal.jpg', alt: 'An 8-bedroom villa, in the estate\'s high-thatch style', badge: 'Concept Image' },
             { src: '/images/villa-golden-hour.jpg', alt: 'A high-thatch villa exterior with pool at golden hour', badge: 'Concept Image' },
             { src: '/images/villa-arrival-1.jpg', alt: 'A high-thatch villa arrival court', badge: 'Concept Image' },
             { src: '/images/villa-arrival-2.jpg', alt: 'A high-thatch villa arrival court with vehicle', badge: 'Concept Image' },
