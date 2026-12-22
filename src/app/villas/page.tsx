@@ -112,6 +112,35 @@ export default async function VillasPage() {
                 </div>
             </Section>
 
+            {/* Floor Plans */}
+            <Section background="white">
+                <div className={styles.container}>
+                    <span className={styles.sectionTitle} style={{ display: 'block', textAlign: 'center', marginBottom: '0.75rem' }}>From the Architect</span>
+                    <h2 className={styles.heading} style={{ textAlign: 'center', marginBottom: '2.5rem' }}>The Floor Plans</h2>
+                    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '2rem' }}>
+                        {FACTS.villas.types.map((t) => (
+                            <div key={t.bedrooms}>
+                                <div style={{ position: 'relative', aspectRatio: '4 / 3', border: '1px solid rgba(0,0,0,0.1)', borderRadius: '4px', overflow: 'hidden', background: 'white' }}>
+                                    <Image
+                                        src={`/images/floorplan-${t.bedrooms}bed.jpg`}
+                                        alt={`Architect's plan for the ${t.bedrooms}-bedroom villa, ${t.areaM2} m²`}
+                                        fill
+                                        style={{ objectFit: 'contain' }}
+                                        sizes="(max-width: 768px) 100vw, 33vw"
+                                    />
+                                </div>
+                                <p style={{ textAlign: 'center', marginTop: '0.75rem', fontFamily: 'var(--font-heading)', fontSize: '1.1rem' }}>
+                                    {t.bedrooms}-Bedroom &middot; {t.areaM2} m²
+                                </p>
+                            </div>
+                        ))}
+                    </div>
+                    <p style={{ textAlign: 'center', fontSize: '0.78rem', opacity: 0.6, marginTop: '2rem', maxWidth: '640px', marginLeft: 'auto', marginRight: 'auto' }}>
+                        From the architect&apos;s A2 drawings. {FACTS.villas.standNote}
+                    </p>
+                </div>
+            </Section>
+
             {/* Design Zoning */}
             <Section background="white">
                 <div className={styles.container} style={{ maxWidth: '760px', margin: '0 auto', textAlign: 'center' }}>
