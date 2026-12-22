@@ -11,6 +11,7 @@ interface HeroProps {
     ctaLink?: string;
     variant?: 'full' | 'small';
     videoSrc?: string;
+    images?: string[];
 }
 
 export default function Hero({
@@ -20,8 +21,10 @@ export default function Hero({
     ctaLink = "/contact",
     variant = "full",
     videoSrc,
+    images,
 }: HeroProps) {
     const [offset, setOffset] = useState(0);
+    const [activeSlide, setActiveSlide] = useState(0);
 
     useEffect(() => {
         const handleScroll = () => {
@@ -30,6 +33,14 @@ export default function Hero({
         window.addEventListener("scroll", handleScroll);
         return () => window.removeEventListener("scroll", handleScroll);
     }, []);
+
+    useEffect(() => {
+        if (!images || images.length < 2) return;
+        const id = setInterval(() => {
+            setActiveSlide((i) => (i + 1) % images.length);
+        }, 6000);
+        return () => clearInterval(id);
+    }, [images]);
 
     return (
         <section className={`${styles.hero} ${styles[variant]}`}>
@@ -43,6 +54,16 @@ export default function Hero({
                     playsInline
                     style={{ transform: `translateY(${offset * 0.5}px)` }}
                 />
+            ) : images && images.length ? (
+                <div className={styles.carousel} style={{ transform: `translateY(${offset * 0.5}px)` }}>
+                    {images.map((src, i) => (
+                        <div
+                            key={src}
+                            className={styles.carouselSlide}
+                            style={{ backgroundImage: `url('${src}')`, opacity: i === activeSlide ? 1 : 0 }}
+                        />
+                    ))}
+                </div>
             ) : (
                 <div
                     className={styles.backgroundImage}

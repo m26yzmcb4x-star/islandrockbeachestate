@@ -214,40 +214,20 @@
     color: var(--color-sand);
 }
 
-/* Explicit right-aligned CTA */
-.rightCta {
+/* Right-aligned actions: language switcher + Enquire CTA */
+.navActions {
     position: absolute;
     right: 2rem;
     top: 50%;
     transform: translateY(-50%);
-    padding: 0.8rem 1.8rem;
-    background: transparent;
-    border: 1px solid currentColor;
-    color: currentColor;
-    border-radius: 0;
-    cursor: pointer;
-    font-family: var(--font-body);
-    text-transform: uppercase;
-    font-size: 0.85rem;
-    letter-spacing: 0.1em;
-    transition: all 0.3s ease;
-    display: block;
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
     z-index: 10;
 }
 
-.rightCta:hover {
-    background: var(--color-charcoal);
-    color: var(--color-sand);
-    border-color: var(--color-charcoal);
-}
-
-.nav.scrolled .rightCta:hover {
-    background: var(--color-charcoal);
-    color: var(--color-sand);
-}
-
 @media (max-width: 1150px) {
-    .rightCta {
+    .navActions {
         display: none;
     }
 }

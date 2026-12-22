@@ -1,0 +1,26 @@
+{
+    "nav": {
+        "golf": "Golfe",
+        "theCourse": "O Percurso",
+        "membership": "Associação",
+        "clubhouse": "Clube",
+        "investment": "Investimento",
+        "villas": "Vivendas",
+        "hotel": "Hotel",
+        "diningLeisure": "Restauração e Lazer",
+        "estate": "Empreendimento",
+        "masterplan": "Plano Diretor",
+        "location": "Localização",
+        "discover": "Descobrir",
+        "gallery": "Galeria",
+        "lifestyle": "Estilo de Vida",
+        "insights": "Novidades",
+        "faq": "FAQ",
+        "enquire": "Contactar",
+        "menu": "Menu",
+        "language": "Idioma"
+    },
+    "home": {
+        "heroCta": "Descobrir o Empreendimento"
+    }
+}

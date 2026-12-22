@@ -1,0 +1,26 @@
+{
+    "nav": {
+        "golf": "Golf",
+        "theCourse": "El Campo",
+        "membership": "Membresía",
+        "clubhouse": "Casa Club",
+        "investment": "Inversión",
+        "villas": "Villas",
+        "hotel": "Hotel",
+        "diningLeisure": "Restauración y Ocio",
+        "estate": "Complejo",
+        "masterplan": "Plan Maestro",
+        "location": "Ubicación",
+        "discover": "Descubrir",
+        "gallery": "Galería",
+        "lifestyle": "Estilo de Vida",
+        "insights": "Novedades",
+        "faq": "FAQ",
+        "enquire": "Contactar",
+        "menu": "Menú",
+        "language": "Idioma"
+    },
+    "home": {
+        "heroCta": "Descubre el Complejo"
+    }
+}

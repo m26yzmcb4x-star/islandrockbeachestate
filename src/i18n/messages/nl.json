@@ -1,0 +1,26 @@
+{
+    "nav": {
+        "golf": "Golf",
+        "theCourse": "De Baan",
+        "membership": "Lidmaatschap",
+        "clubhouse": "Clubhuis",
+        "investment": "Investering",
+        "villas": "Villa's",
+        "hotel": "Hotel",
+        "diningLeisure": "Eten & Vrije Tijd",
+        "estate": "Landgoed",
+        "masterplan": "Masterplan",
+        "location": "Locatie",
+        "discover": "Ontdek",
+        "gallery": "Galerij",
+        "lifestyle": "Lifestyle",
+        "insights": "Inzichten",
+        "faq": "FAQ",
+        "enquire": "Contact",
+        "menu": "Menu",
+        "language": "Taal"
+    },
+    "home": {
+        "heroCta": "Ontdek het Landgoed"
+    }
+}

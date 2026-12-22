@@ -1,0 +1,26 @@
+{
+    "nav": {
+        "golf": "Golf",
+        "theCourse": "The Course",
+        "membership": "Membership",
+        "clubhouse": "Clubhouse",
+        "investment": "Investment",
+        "villas": "Villas",
+        "hotel": "Hotel",
+        "diningLeisure": "Dining & Leisure",
+        "estate": "Estate",
+        "masterplan": "Masterplan",
+        "location": "Location",
+        "discover": "Discover",
+        "gallery": "Gallery",
+        "lifestyle": "Lifestyle",
+        "insights": "Insights",
+        "faq": "FAQ",
+        "enquire": "Enquire",
+        "menu": "Menu",
+        "language": "Language"
+    },
+    "home": {
+        "heroCta": "Explore the Estate"
+    }
+}

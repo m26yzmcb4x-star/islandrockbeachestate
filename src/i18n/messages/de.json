@@ -1,0 +1,26 @@
+{
+    "nav": {
+        "golf": "Golf",
+        "theCourse": "Der Platz",
+        "membership": "Mitgliedschaft",
+        "clubhouse": "Clubhaus",
+        "investment": "Investition",
+        "villas": "Villen",
+        "hotel": "Hotel",
+        "diningLeisure": "Gastronomie & Freizeit",
+        "estate": "Anwesen",
+        "masterplan": "Masterplan",
+        "location": "Lage",
+        "discover": "Entdecken",
+        "gallery": "Galerie",
+        "lifestyle": "Lifestyle",
+        "insights": "Einblicke",
+        "faq": "FAQ",
+        "enquire": "Anfragen",
+        "menu": "Menü",
+        "language": "Sprache"
+    },
+    "home": {
+        "heroCta": "Das Anwesen Entdecken"
+    }
+}

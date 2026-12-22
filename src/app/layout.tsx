@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { Cinzel, Inter } from "next/font/google";
+import { NextIntlClientProvider } from "next-intl";
+import { getLocale, getMessages } from "next-intl/server";
 import "./globals.css";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
@@ -52,19 +54,24 @@ export const metadata: Metadata = {
   },
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const locale = await getLocale();
+  const messages = await getMessages();
+
   return (
-    <html lang="en">
+    <html lang={locale}>
       <body className={`${cinzel.variable} ${inter.variable}`}>
-        <Navigation />
-        <main style={{ minHeight: '100vh' }}>
-          {children}
-        </main>
-        <Footer />
+        <NextIntlClientProvider locale={locale} messages={messages}>
+          <Navigation />
+          <main style={{ minHeight: '100vh' }}>
+            {children}
+          </main>
+          <Footer />
+        </NextIntlClientProvider>
         <WhatsAppFloat />
         <ScrollCTA />
         <GoogleAnalytics />

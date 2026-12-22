@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
+import { getTranslations } from "next-intl/server";
 import Hero from "@/components/Hero";
 import Section from "@/components/Section";
 import styles from "@/styles/Home.module.css";
@@ -7,14 +8,22 @@ import ScrollReveal from "@/components/ScrollReveal";
 import { Gem, Maximize2, ShieldCheck } from "lucide-react";
 import { FACTS } from "@/lib/facts";
 
-export default function Home() {
+export default async function Home() {
+  const t = await getTranslations("home");
   return (
     <main>
       <Hero
         headline="Island Rock Golf Estate"
         subheadline={`${FACTS.golf.holes} Holes of Golf. Beachfront Living. A Rare Investment on Mozambique's Untouched Coast.`}
-        ctaText="Explore the Estate"
+        ctaText={t("heroCta")}
         ctaLink="#lifestyle"
+        images={[
+          "/images/new-island-rock-detail.jpg",
+          "/images/home-hero-new.jpg",
+          "/images/hero-reef.jpg",
+          "/images/coastline.jpg",
+          "/images/sunset-dunes.jpg",
+        ]}
       />
 
       <div style={{ background: 'var(--color-charcoal)', color: 'white', textAlign: 'center', padding: '0.85rem 2rem', fontSize: '0.78rem', letterSpacing: '0.18em', textTransform: 'uppercase' }}>

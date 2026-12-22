@@ -1,0 +1,26 @@
+{
+    "nav": {
+        "golf": "Golf",
+        "theCourse": "Le Parcours",
+        "membership": "Adhésion",
+        "clubhouse": "Clubhouse",
+        "investment": "Investissement",
+        "villas": "Villas",
+        "hotel": "Hôtel",
+        "diningLeisure": "Restauration et Loisirs",
+        "estate": "Domaine",
+        "masterplan": "Plan Directeur",
+        "location": "Emplacement",
+        "discover": "Découvrir",
+        "gallery": "Galerie",
+        "lifestyle": "Art de Vivre",
+        "insights": "Actualités",
+        "faq": "FAQ",
+        "enquire": "Contact",
+        "menu": "Menu",
+        "language": "Langue"
+    },
+    "home": {
+        "heroCta": "Découvrir le Domaine"
+    }
+}

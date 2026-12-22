@@ -1,0 +1,26 @@
+{
+    "nav": {
+        "golf": "Golf",
+        "theCourse": "Il Percorso",
+        "membership": "Iscrizione",
+        "clubhouse": "Clubhouse",
+        "investment": "Investimento",
+        "villas": "Ville",
+        "hotel": "Hotel",
+        "diningLeisure": "Ristorazione e Tempo Libero",
+        "estate": "Tenuta",
+        "masterplan": "Piano Generale",
+        "location": "Posizione",
+        "discover": "Scopri",
+        "gallery": "Galleria",
+        "lifestyle": "Stile di Vita",
+        "insights": "Approfondimenti",
+        "faq": "FAQ",
+        "enquire": "Contattaci",
+        "menu": "Menu",
+        "language": "Lingua"
+    },
+    "home": {
+        "heroCta": "Esplora la Tenuta"
+    }
+}

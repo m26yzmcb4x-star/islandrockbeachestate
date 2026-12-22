@@ -4,13 +4,16 @@ import { useState, useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
+import { useTranslations } from "next-intl";
 import styles from "./Navigation.module.css";
 import { X } from "lucide-react";
+import LanguageSwitcher from "./LanguageSwitcher";
 
 export default function Navigation() {
     const [isScrolled, setIsScrolled] = useState(false);
     const [isMobileOpen, setIsMobileOpen] = useState(false);
     const pathname = usePathname();
+    const t = useTranslations("nav");
 
     useEffect(() => {
         const handleScroll = () => {
@@ -26,33 +29,33 @@ export default function Navigation() {
     // Grouped into six top-level items (three with dropdowns) instead of a
     // flat list of ten, so the header reads clean rather than cluttered.
     // Ordered by owner priority: golf and investment lead, villas follow, hotel last.
-    const navLinks: { name: string; href: string; children?: { name: string; href: string }[] }[] = [
+    const navLinks: { nameKey: string; href: string; children?: { nameKey: string; href: string }[] }[] = [
         {
-            name: "Golf", href: "/golf", children: [
-                { name: "The Course", href: "/golf/course" },
-                { name: "Membership", href: "/golf/membership" },
-                { name: "Clubhouse", href: "/golf/clubhouse" },
+            nameKey: "golf", href: "/golf", children: [
+                { nameKey: "theCourse", href: "/golf/course" },
+                { nameKey: "membership", href: "/golf/membership" },
+                { nameKey: "clubhouse", href: "/golf/clubhouse" },
             ]
         },
-        { name: "Investment", href: "/investment" },
-        { name: "Villas", href: "/villas" },
+        { nameKey: "investment", href: "/investment" },
+        { nameKey: "villas", href: "/villas" },
         {
-            name: "Hotel", href: "/hotel", children: [
-                { name: "Dining & Leisure", href: "/dining" },
-            ]
-        },
-        {
-            name: "Estate", href: "/", children: [
-                { name: "Masterplan", href: "/masterplan" },
-                { name: "Location", href: "/location" },
+            nameKey: "hotel", href: "/hotel", children: [
+                { nameKey: "diningLeisure", href: "/dining" },
             ]
         },
         {
-            name: "Discover", href: "/gallery", children: [
-                { name: "Gallery", href: "/gallery" },
-                { name: "Lifestyle", href: "/lifestyle" },
-                { name: "Insights", href: "/blog" },
-                { name: "FAQ", href: "/faq" },
+            nameKey: "estate", href: "/", children: [
+                { nameKey: "masterplan", href: "/masterplan" },
+                { nameKey: "location", href: "/location" },
+            ]
+        },
+        {
+            nameKey: "discover", href: "/gallery", children: [
+                { nameKey: "gallery", href: "/gallery" },
+                { nameKey: "lifestyle", href: "/lifestyle" },
+                { nameKey: "insights", href: "/blog" },
+                { nameKey: "faq", href: "/faq" },
             ]
         },
     ];
@@ -83,14 +86,14 @@ export default function Navigation() {
                                     href={link.href}
                                     className={`${styles.link} ${isLinkActive(link) ? styles.active : ''}`}
                                 >
-                                    {link.name}
+                                    {t(link.nameKey)}
                                     {link.children && <span className={styles.caret}>▾</span>}
                                 </Link>
                                 {link.children && (
                                     <div className={styles.dropdown}>
                                         {link.children.map((child) => (
                                             <Link key={child.href} href={child.href} className={styles.dropdownLink}>
-                                                {child.name}
+                                                {t(child.nameKey)}
                                             </Link>
                                         ))}
                                     </div>
@@ -99,15 +102,18 @@ export default function Navigation() {
                         ))}
                     </div>
 
-                    {/* Right-aligned Enquire Button (Always visible on desktop) */}
-                    <Link href="/contact" className={styles.rightCta}>Enquire</Link>
+                    {/* Right-aligned actions: language switcher + Enquire (always visible on desktop) */}
+                    <div className={styles.navActions}>
+                        <LanguageSwitcher />
+                        <Link href="/contact" className={styles.cta}>{t("enquire")}</Link>
+                    </div>
 
                     <button
                         className={styles.menuButton}
                         onClick={() => setIsMobileOpen(true)}
                         aria-label="Open menu"
                     >
-                        Menu
+                        {t("menu")}
                     </button>
                 </div>
             </nav>
@@ -129,7 +135,7 @@ export default function Navigation() {
                             className={styles.mobileLink}
                             onClick={() => setIsMobileOpen(false)}
                         >
-                            {link.name}
+                            {t(link.nameKey)}
                         </Link>
                         {link.children && link.children.map((child) => (
                             <Link
@@ -138,20 +144,21 @@ export default function Navigation() {
                                 className={styles.mobileSubLink}
                                 onClick={() => setIsMobileOpen(false)}
                             >
-                                {child.name}
+                                {t(child.nameKey)}
                             </Link>
                         ))}
                     </div>
                 ))}
                 {/* Enquire in mobile menu as well */}
-                <Link 
-                    href="/contact" 
-                    className={styles.mobileLink} 
+                <Link
+                    href="/contact"
+                    className={styles.mobileLink}
                     style={{ marginTop: '1rem', textDecoration: 'underline' }}
                     onClick={() => setIsMobileOpen(false)}
                 >
-                    Enquire
+                    {t("enquire")}
                 </Link>
+                <LanguageSwitcher />
             </div>
         </>
     );
